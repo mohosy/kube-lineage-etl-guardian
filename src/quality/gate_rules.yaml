@@ -1,0 +1,7 @@
+checks:
+  - id: missing_source_ratio
+    threshold: 0.05
+    hard_fail: true
+  - id: manifest_mismatch_ratio
+    threshold: 0.0
+    hard_fail: true
